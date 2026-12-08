@@ -1,0 +1,8 @@
+{
+  "template": "${item} · ${price} / ${unit}",
+  "fields": {
+    "item": "Tea",
+    "price": "4.50",
+    "unit": "box"
+  }
+}
